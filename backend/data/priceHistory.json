@@ -1,0 +1,6298 @@
+{
+  "amul_taaza_toned_fresh_milk_amul_blinkit": {
+    "productName": "Amul Taaza Toned Fresh Milk",
+    "brand": "Amul",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 23
+      },
+      {
+        "date": "2025-11-26",
+        "price": 22.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 23.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 25.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 24
+      },
+      {
+        "date": "2025-11-30",
+        "price": 23.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 22.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 24
+      },
+      {
+        "date": "2025-12-04",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 22.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 24.5
+      }
+    ]
+  },
+  "amul_taaza_toned_fresh_milk_amul_instamart": {
+    "productName": "Amul Taaza Toned Fresh Milk",
+    "brand": "Amul",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 25.5
+      }
+    ]
+  },
+  "amul_taaza_toned_fresh_milk_amul_zepto": {
+    "productName": "Amul Taaza Toned Fresh Milk",
+    "brand": "Amul",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 24
+      },
+      {
+        "date": "2025-12-10",
+        "price": 24
+      },
+      {
+        "date": "2025-12-11",
+        "price": 24
+      },
+      {
+        "date": "2025-12-12",
+        "price": 24
+      }
+    ]
+  },
+  "amul_taaza_toned_fresh_milk_amul_bigbasket": {
+    "productName": "Amul Taaza Toned Fresh Milk",
+    "brand": "Amul",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 24.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 24.5
+      }
+    ]
+  },
+  "mother_dairy_full_cream_milk_mother_dairy_blinkit": {
+    "productName": "Mother Dairy Full Cream Milk",
+    "brand": "Mother Dairy",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 28.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 30
+      },
+      {
+        "date": "2025-11-27",
+        "price": 29.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 29.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 31
+      },
+      {
+        "date": "2025-11-30",
+        "price": 33
+      },
+      {
+        "date": "2025-12-01",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 31
+      },
+      {
+        "date": "2025-12-03",
+        "price": 30
+      },
+      {
+        "date": "2025-12-04",
+        "price": 33
+      },
+      {
+        "date": "2025-12-05",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 28
+      },
+      {
+        "date": "2025-12-07",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 31
+      },
+      {
+        "date": "2025-12-09",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 30.5
+      }
+    ]
+  },
+  "mother_dairy_toned_milk_mother_dairy_blinkit": {
+    "productName": "Mother Dairy Toned Milk",
+    "brand": "Mother Dairy",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32.5
+      }
+    ]
+  },
+  "mother_dairy_full_cream_milk_mother_dairy_instamart": {
+    "productName": "Mother Dairy Full Cream Milk",
+    "brand": "Mother Dairy",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 32
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32
+      },
+      {
+        "date": "2025-12-11",
+        "price": 32
+      },
+      {
+        "date": "2025-12-12",
+        "price": 32
+      }
+    ]
+  },
+  "mother_dairy_toned_milk_mother_dairy_instamart": {
+    "productName": "Mother Dairy Toned Milk",
+    "brand": "Mother Dairy",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32.5
+      }
+    ]
+  },
+  "mother_dairy_full_cream_milk_mother_dairy_zepto": {
+    "productName": "Mother Dairy Full Cream Milk",
+    "brand": "Mother Dairy",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 26.5
+      }
+    ]
+  },
+  "mother_dairy_toned_milk_mother_dairy_zepto": {
+    "productName": "Mother Dairy Toned Milk",
+    "brand": "Mother Dairy",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 32
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32
+      }
+    ]
+  },
+  "mother_dairy_full_cream_milk_mother_dairy_bigbasket": {
+    "productName": "Mother Dairy Full Cream Milk",
+    "brand": "Mother Dairy",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 29
+      },
+      {
+        "date": "2025-12-10",
+        "price": 29
+      },
+      {
+        "date": "2025-12-11",
+        "price": 29
+      },
+      {
+        "date": "2025-12-12",
+        "price": 29
+      }
+    ]
+  },
+  "mother_dairy_toned_milk_mother_dairy_bigbasket": {
+    "productName": "Mother Dairy Toned Milk",
+    "brand": "Mother Dairy",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 31
+      },
+      {
+        "date": "2025-12-10",
+        "price": 31
+      }
+    ]
+  },
+  "nestle_everyday_dairy_whitener_nestle_blinkit": {
+    "productName": "Nestle Everyday Dairy Whitener",
+    "brand": "Nestle",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 30
+      },
+      {
+        "date": "2025-11-26",
+        "price": 31
+      },
+      {
+        "date": "2025-11-27",
+        "price": 30
+      },
+      {
+        "date": "2025-11-28",
+        "price": 32
+      },
+      {
+        "date": "2025-11-29",
+        "price": 31
+      },
+      {
+        "date": "2025-11-30",
+        "price": 31
+      },
+      {
+        "date": "2025-12-01",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 31
+      },
+      {
+        "date": "2025-12-03",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 30
+      },
+      {
+        "date": "2025-12-05",
+        "price": 34.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 34
+      },
+      {
+        "date": "2025-12-07",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 32.5
+      }
+    ]
+  },
+  "nestle_everyday_dairy_whitener_nestle_instamart": {
+    "productName": "Nestle Everyday Dairy Whitener",
+    "brand": "Nestle",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 33.5
+      }
+    ]
+  },
+  "nestle_everyday_dairy_whitener_nestle_zepto": {
+    "productName": "Nestle Everyday Dairy Whitener",
+    "brand": "Nestle",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 31.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 31.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 31.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 31.5
+      }
+    ]
+  },
+  "nestle_everyday_dairy_whitener_nestle_bigbasket": {
+    "productName": "Nestle Everyday Dairy Whitener",
+    "brand": "Nestle",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 32
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32
+      },
+      {
+        "date": "2025-12-11",
+        "price": 32
+      },
+      {
+        "date": "2025-12-12",
+        "price": 32
+      }
+    ]
+  },
+  "amul_gold_full_cream_milk_amul_blinkit": {
+    "productName": "Amul Gold Full Cream Milk",
+    "brand": "Amul",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 31.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 27.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 30.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 33.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 29.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 30
+      },
+      {
+        "date": "2025-12-01",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 30
+      },
+      {
+        "date": "2025-12-04",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 33
+      },
+      {
+        "date": "2025-12-06",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 32
+      },
+      {
+        "date": "2025-12-08",
+        "price": 30
+      },
+      {
+        "date": "2025-12-09",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 30.5
+      }
+    ]
+  },
+  "amul_gold_full_cream_milk_amul_instamart": {
+    "productName": "Amul Gold Full Cream Milk",
+    "brand": "Amul",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 30.5
+      }
+    ]
+  },
+  "amul_gold_full_cream_milk_amul_zepto": {
+    "productName": "Amul Gold Full Cream Milk",
+    "brand": "Amul",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 28
+      },
+      {
+        "date": "2025-12-10",
+        "price": 28
+      },
+      {
+        "date": "2025-12-11",
+        "price": 28
+      },
+      {
+        "date": "2025-12-12",
+        "price": 28
+      }
+    ]
+  },
+  "amul_gold_full_cream_milk_amul_bigbasket": {
+    "productName": "Amul Gold Full Cream Milk",
+    "brand": "Amul",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 29.5
+      }
+    ]
+  },
+  "britannia_milk_shakti_toned_britannia_blinkit": {
+    "productName": "Britannia Milk Shakti Toned",
+    "brand": "Britannia",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 25.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 25.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 26
+      },
+      {
+        "date": "2025-11-28",
+        "price": 28.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 28.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 27
+      },
+      {
+        "date": "2025-12-01",
+        "price": 26
+      },
+      {
+        "date": "2025-12-02",
+        "price": 29
+      },
+      {
+        "date": "2025-12-03",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 26
+      },
+      {
+        "date": "2025-12-06",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 27.5
+      }
+    ]
+  },
+  "britannia_milk_shakti_toned_britannia_instamart": {
+    "productName": "Britannia Milk Shakti Toned",
+    "brand": "Britannia",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 29
+      },
+      {
+        "date": "2025-12-10",
+        "price": 29
+      },
+      {
+        "date": "2025-12-11",
+        "price": 29
+      },
+      {
+        "date": "2025-12-12",
+        "price": 29
+      }
+    ]
+  },
+  "britannia_milk_shakti_toned_britannia_zepto": {
+    "productName": "Britannia Milk Shakti Toned",
+    "brand": "Britannia",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 25
+      },
+      {
+        "date": "2025-12-10",
+        "price": 25
+      },
+      {
+        "date": "2025-12-11",
+        "price": 25
+      },
+      {
+        "date": "2025-12-12",
+        "price": 25
+      }
+    ]
+  },
+  "britannia_milk_shakti_toned_britannia_bigbasket": {
+    "productName": "Britannia Milk Shakti Toned",
+    "brand": "Britannia",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 26
+      },
+      {
+        "date": "2025-12-10",
+        "price": 26
+      },
+      {
+        "date": "2025-12-11",
+        "price": 26
+      },
+      {
+        "date": "2025-12-12",
+        "price": 26
+      }
+    ]
+  },
+  "nandini_toned_milk_nandini_blinkit": {
+    "productName": "Nandini Toned Milk",
+    "brand": "Nandini",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 28.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 29.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 29.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 30
+      },
+      {
+        "date": "2025-11-29",
+        "price": 26
+      },
+      {
+        "date": "2025-11-30",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 26
+      },
+      {
+        "date": "2025-12-04",
+        "price": 28.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 26
+      },
+      {
+        "date": "2025-12-06",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 29
+      },
+      {
+        "date": "2025-12-09",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 27.5
+      }
+    ]
+  },
+  "nandini_toned_milk_nandini_instamart": {
+    "productName": "Nandini Toned Milk",
+    "brand": "Nandini",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 27.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 27.5
+      }
+    ]
+  },
+  "nandini_toned_milk_nandini_zepto": {
+    "productName": "Nandini Toned Milk",
+    "brand": "Nandini",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 25.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 25.5
+      }
+    ]
+  },
+  "nandini_toned_milk_nandini_bigbasket": {
+    "productName": "Nandini Toned Milk",
+    "brand": "Nandini",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 26.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 26.5
+      }
+    ]
+  },
+  "amul_slim_&_trim_milk_amul_blinkit": {
+    "productName": "Amul Slim & Trim Milk",
+    "brand": "Amul",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 35.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 36
+      },
+      {
+        "date": "2025-11-27",
+        "price": 35
+      },
+      {
+        "date": "2025-11-28",
+        "price": 31
+      },
+      {
+        "date": "2025-11-29",
+        "price": 32.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 36
+      },
+      {
+        "date": "2025-12-01",
+        "price": 32
+      },
+      {
+        "date": "2025-12-02",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 37
+      },
+      {
+        "date": "2025-12-05",
+        "price": 33
+      },
+      {
+        "date": "2025-12-06",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 31
+      },
+      {
+        "date": "2025-12-09",
+        "price": 34
+      },
+      {
+        "date": "2025-12-10",
+        "price": 34
+      },
+      {
+        "date": "2025-12-11",
+        "price": 34
+      },
+      {
+        "date": "2025-12-12",
+        "price": 34
+      }
+    ]
+  },
+  "amul_slim_&_trim_milk_amul_instamart": {
+    "productName": "Amul Slim & Trim Milk",
+    "brand": "Amul",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 35.5
+      }
+    ]
+  },
+  "amul_slim_&_trim_milk_amul_zepto": {
+    "productName": "Amul Slim & Trim Milk",
+    "brand": "Amul",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 34
+      },
+      {
+        "date": "2025-12-10",
+        "price": 34
+      },
+      {
+        "date": "2025-12-11",
+        "price": 34
+      },
+      {
+        "date": "2025-12-12",
+        "price": 34
+      }
+    ]
+  },
+  "amul_slim_&_trim_milk_amul_bigbasket": {
+    "productName": "Amul Slim & Trim Milk",
+    "brand": "Amul",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 35.5
+      }
+    ]
+  },
+  "aashirvaad_whole_wheat_atta_aashirvaad_blinkit": {
+    "productName": "Aashirvaad Whole Wheat Atta",
+    "brand": "Aashirvaad",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 207.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 195
+      },
+      {
+        "date": "2025-11-27",
+        "price": 201.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 204
+      },
+      {
+        "date": "2025-11-29",
+        "price": 212
+      },
+      {
+        "date": "2025-11-30",
+        "price": 200.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 225
+      },
+      {
+        "date": "2025-12-02",
+        "price": 212.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 197.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 225.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 201.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 206.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 226.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 206
+      },
+      {
+        "date": "2025-12-09",
+        "price": 208
+      },
+      {
+        "date": "2025-12-10",
+        "price": 208
+      },
+      {
+        "date": "2025-12-12",
+        "price": 208
+      }
+    ]
+  },
+  "aashirvaad_select_sharbati_atta_aashirvaad_blinkit": {
+    "productName": "Aashirvaad Select Sharbati Atta",
+    "brand": "Aashirvaad",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 212
+      },
+      {
+        "date": "2025-12-10",
+        "price": 212
+      }
+    ]
+  },
+  "aashirvaad_whole_wheat_atta_aashirvaad_instamart": {
+    "productName": "Aashirvaad Whole Wheat Atta",
+    "brand": "Aashirvaad",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 220
+      },
+      {
+        "date": "2025-12-10",
+        "price": 220
+      },
+      {
+        "date": "2025-12-12",
+        "price": 220
+      }
+    ]
+  },
+  "aashirvaad_select_sharbati_atta_aashirvaad_instamart": {
+    "productName": "Aashirvaad Select Sharbati Atta",
+    "brand": "Aashirvaad",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 208
+      },
+      {
+        "date": "2025-12-10",
+        "price": 208
+      }
+    ]
+  },
+  "aashirvaad_whole_wheat_atta_aashirvaad_zepto": {
+    "productName": "Aashirvaad Whole Wheat Atta",
+    "brand": "Aashirvaad",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 200
+      },
+      {
+        "date": "2025-12-10",
+        "price": 200
+      },
+      {
+        "date": "2025-12-12",
+        "price": 200
+      }
+    ]
+  },
+  "aashirvaad_select_sharbati_atta_aashirvaad_zepto": {
+    "productName": "Aashirvaad Select Sharbati Atta",
+    "brand": "Aashirvaad",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 202
+      },
+      {
+        "date": "2025-12-10",
+        "price": 202
+      }
+    ]
+  },
+  "aashirvaad_whole_wheat_atta_aashirvaad_bigbasket": {
+    "productName": "Aashirvaad Whole Wheat Atta",
+    "brand": "Aashirvaad",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 197.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 197.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 197.5
+      }
+    ]
+  },
+  "aashirvaad_select_sharbati_atta_aashirvaad_bigbasket": {
+    "productName": "Aashirvaad Select Sharbati Atta",
+    "brand": "Aashirvaad",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 216.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 216.5
+      }
+    ]
+  },
+  "pillsbury_chakki_fresh_atta_pillsbury_blinkit": {
+    "productName": "Pillsbury Chakki Fresh Atta",
+    "brand": "Pillsbury",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 236
+      },
+      {
+        "date": "2025-11-26",
+        "price": 214
+      },
+      {
+        "date": "2025-11-27",
+        "price": 227
+      },
+      {
+        "date": "2025-11-28",
+        "price": 229
+      },
+      {
+        "date": "2025-11-29",
+        "price": 246
+      },
+      {
+        "date": "2025-11-30",
+        "price": 220
+      },
+      {
+        "date": "2025-12-01",
+        "price": 236
+      },
+      {
+        "date": "2025-12-02",
+        "price": 255
+      },
+      {
+        "date": "2025-12-03",
+        "price": 254
+      },
+      {
+        "date": "2025-12-04",
+        "price": 226
+      },
+      {
+        "date": "2025-12-05",
+        "price": 240.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 233.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 229.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 248.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 236
+      },
+      {
+        "date": "2025-12-10",
+        "price": 236
+      }
+    ]
+  },
+  "pillsbury_chakki_fresh_atta_pillsbury_instamart": {
+    "productName": "Pillsbury Chakki Fresh Atta",
+    "brand": "Pillsbury",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 231.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 231.5
+      }
+    ]
+  },
+  "pillsbury_chakki_fresh_atta_pillsbury_zepto": {
+    "productName": "Pillsbury Chakki Fresh Atta",
+    "brand": "Pillsbury",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 227
+      },
+      {
+        "date": "2025-12-10",
+        "price": 227
+      }
+    ]
+  },
+  "pillsbury_chakki_fresh_atta_pillsbury_bigbasket": {
+    "productName": "Pillsbury Chakki Fresh Atta",
+    "brand": "Pillsbury",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 240.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 240.5
+      }
+    ]
+  },
+  "fortune_chakki_fresh_atta_fortune_blinkit": {
+    "productName": "Fortune Chakki Fresh Atta",
+    "brand": "Fortune",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 216.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 213
+      },
+      {
+        "date": "2025-11-27",
+        "price": 197.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 215
+      },
+      {
+        "date": "2025-11-29",
+        "price": 204.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 205
+      },
+      {
+        "date": "2025-12-01",
+        "price": 202
+      },
+      {
+        "date": "2025-12-02",
+        "price": 208.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 230
+      },
+      {
+        "date": "2025-12-04",
+        "price": 214.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 230
+      },
+      {
+        "date": "2025-12-06",
+        "price": 210.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 197
+      },
+      {
+        "date": "2025-12-08",
+        "price": 205.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 212
+      },
+      {
+        "date": "2025-12-10",
+        "price": 212
+      }
+    ]
+  },
+  "fortune_chakki_fresh_atta_fortune_instamart": {
+    "productName": "Fortune Chakki Fresh Atta",
+    "brand": "Fortune",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 214
+      },
+      {
+        "date": "2025-12-10",
+        "price": 214
+      }
+    ]
+  },
+  "fortune_chakki_fresh_atta_fortune_zepto": {
+    "productName": "Fortune Chakki Fresh Atta",
+    "brand": "Fortune",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 190
+      },
+      {
+        "date": "2025-12-10",
+        "price": 190
+      }
+    ]
+  },
+  "fortune_chakki_fresh_atta_fortune_bigbasket": {
+    "productName": "Fortune Chakki Fresh Atta",
+    "brand": "Fortune",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 214
+      },
+      {
+        "date": "2025-12-10",
+        "price": 214
+      }
+    ]
+  },
+  "nature_fresh_sampoorna_chakki_atta_nature_fresh_blinkit": {
+    "productName": "Nature Fresh Sampoorna Chakki Atta",
+    "brand": "Nature Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 265
+      },
+      {
+        "date": "2025-11-26",
+        "price": 254.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 248
+      },
+      {
+        "date": "2025-11-28",
+        "price": 273.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 269
+      },
+      {
+        "date": "2025-11-30",
+        "price": 279.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 264
+      },
+      {
+        "date": "2025-12-02",
+        "price": 268.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 273
+      },
+      {
+        "date": "2025-12-04",
+        "price": 241.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 284
+      },
+      {
+        "date": "2025-12-06",
+        "price": 248
+      },
+      {
+        "date": "2025-12-07",
+        "price": 283
+      },
+      {
+        "date": "2025-12-08",
+        "price": 282.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 262.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 262.5
+      }
+    ]
+  },
+  "nature_fresh_sampoorna_chakki_atta_nature_fresh_instamart": {
+    "productName": "Nature Fresh Sampoorna Chakki Atta",
+    "brand": "Nature Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 262.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 262.5
+      }
+    ]
+  },
+  "nature_fresh_sampoorna_chakki_atta_nature_fresh_zepto": {
+    "productName": "Nature Fresh Sampoorna Chakki Atta",
+    "brand": "Nature Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 237
+      },
+      {
+        "date": "2025-12-10",
+        "price": 237
+      }
+    ]
+  },
+  "nature_fresh_sampoorna_chakki_atta_nature_fresh_bigbasket": {
+    "productName": "Nature Fresh Sampoorna Chakki Atta",
+    "brand": "Nature Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 254
+      },
+      {
+        "date": "2025-12-10",
+        "price": 254
+      }
+    ]
+  },
+  "annapurna_whole_wheat_atta_annapurna_blinkit": {
+    "productName": "Annapurna Whole Wheat Atta",
+    "brand": "Annapurna",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-25",
+        "price": 193.5
+      },
+      {
+        "date": "2025-11-26",
+        "price": 222.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 212.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 218
+      },
+      {
+        "date": "2025-11-29",
+        "price": 193.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 220
+      },
+      {
+        "date": "2025-12-01",
+        "price": 206
+      },
+      {
+        "date": "2025-12-02",
+        "price": 228.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 201
+      },
+      {
+        "date": "2025-12-04",
+        "price": 213.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 197
+      },
+      {
+        "date": "2025-12-06",
+        "price": 222
+      },
+      {
+        "date": "2025-12-07",
+        "price": 232
+      },
+      {
+        "date": "2025-12-08",
+        "price": 225.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 211.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 211.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 211.5
+      }
+    ]
+  },
+  "annapurna_whole_wheat_atta_annapurna_instamart": {
+    "productName": "Annapurna Whole Wheat Atta",
+    "brand": "Annapurna",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 227
+      },
+      {
+        "date": "2025-12-10",
+        "price": 227
+      },
+      {
+        "date": "2025-12-12",
+        "price": 227
+      }
+    ]
+  },
+  "annapurna_whole_wheat_atta_annapurna_zepto": {
+    "productName": "Annapurna Whole Wheat Atta",
+    "brand": "Annapurna",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 203
+      },
+      {
+        "date": "2025-12-10",
+        "price": 203
+      },
+      {
+        "date": "2025-12-12",
+        "price": 203
+      }
+    ]
+  },
+  "annapurna_whole_wheat_atta_annapurna_bigbasket": {
+    "productName": "Annapurna Whole Wheat Atta",
+    "brand": "Annapurna",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-09",
+        "price": 208.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 208.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 208.5
+      }
+    ]
+  },
+  "india_gate_basmati_rice_india_gate_blinkit": {
+    "productName": "India Gate Basmati Rice",
+    "brand": "India Gate",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 93.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 100
+      },
+      {
+        "date": "2025-11-28",
+        "price": 104
+      },
+      {
+        "date": "2025-11-29",
+        "price": 92
+      },
+      {
+        "date": "2025-11-30",
+        "price": 88
+      },
+      {
+        "date": "2025-12-01",
+        "price": 91.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 99
+      },
+      {
+        "date": "2025-12-03",
+        "price": 105
+      },
+      {
+        "date": "2025-12-04",
+        "price": 96
+      },
+      {
+        "date": "2025-12-05",
+        "price": 90.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 104
+      },
+      {
+        "date": "2025-12-07",
+        "price": 103
+      },
+      {
+        "date": "2025-12-08",
+        "price": 98.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 101.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 96
+      },
+      {
+        "date": "2025-12-12",
+        "price": 96
+      }
+    ]
+  },
+  "india_gate_basmati_rice_india_gate_instamart": {
+    "productName": "India Gate Basmati Rice",
+    "brand": "India Gate",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 98
+      },
+      {
+        "date": "2025-12-12",
+        "price": 98
+      }
+    ]
+  },
+  "india_gate_basmati_rice_india_gate_zepto": {
+    "productName": "India Gate Basmati Rice",
+    "brand": "India Gate",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 95
+      },
+      {
+        "date": "2025-12-12",
+        "price": 95
+      }
+    ]
+  },
+  "india_gate_basmati_rice_india_gate_bigbasket": {
+    "productName": "India Gate Basmati Rice",
+    "brand": "India Gate",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 101
+      },
+      {
+        "date": "2025-12-12",
+        "price": 101
+      }
+    ]
+  },
+  "daawat_basmati_rice_daawat_blinkit": {
+    "productName": "Daawat Basmati Rice",
+    "brand": "Daawat",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 149.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 166
+      },
+      {
+        "date": "2025-11-28",
+        "price": 139.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 161
+      },
+      {
+        "date": "2025-11-30",
+        "price": 138
+      },
+      {
+        "date": "2025-12-01",
+        "price": 141
+      },
+      {
+        "date": "2025-12-02",
+        "price": 144
+      },
+      {
+        "date": "2025-12-03",
+        "price": 145
+      },
+      {
+        "date": "2025-12-04",
+        "price": 166
+      },
+      {
+        "date": "2025-12-05",
+        "price": 147.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 153.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 165
+      },
+      {
+        "date": "2025-12-08",
+        "price": 153
+      },
+      {
+        "date": "2025-12-09",
+        "price": 137.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 151.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 151.5
+      }
+    ]
+  },
+  "daawat_basmati_rice_daawat_instamart": {
+    "productName": "Daawat Basmati Rice",
+    "brand": "Daawat",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 151.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 151.5
+      }
+    ]
+  },
+  "daawat_basmati_rice_daawat_zepto": {
+    "productName": "Daawat Basmati Rice",
+    "brand": "Daawat",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 151.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 151.5
+      }
+    ]
+  },
+  "daawat_basmati_rice_daawat_bigbasket": {
+    "productName": "Daawat Basmati Rice",
+    "brand": "Daawat",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 146.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 146.5
+      }
+    ]
+  },
+  "fortune_biryani_special_rice_fortune_blinkit": {
+    "productName": "Fortune Biryani Special Rice",
+    "brand": "Fortune",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 83
+      },
+      {
+        "date": "2025-11-27",
+        "price": 90.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 97.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 91
+      },
+      {
+        "date": "2025-11-30",
+        "price": 92
+      },
+      {
+        "date": "2025-12-01",
+        "price": 90
+      },
+      {
+        "date": "2025-12-02",
+        "price": 97.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 90.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 91.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 89
+      },
+      {
+        "date": "2025-12-06",
+        "price": 96.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 84
+      },
+      {
+        "date": "2025-12-08",
+        "price": 86
+      },
+      {
+        "date": "2025-12-09",
+        "price": 87
+      },
+      {
+        "date": "2025-12-10",
+        "price": 90
+      },
+      {
+        "date": "2025-12-12",
+        "price": 90
+      }
+    ]
+  },
+  "fortune_biryani_special_rice_fortune_instamart": {
+    "productName": "Fortune Biryani Special Rice",
+    "brand": "Fortune",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 91
+      },
+      {
+        "date": "2025-12-12",
+        "price": 91
+      }
+    ]
+  },
+  "fortune_biryani_special_rice_fortune_zepto": {
+    "productName": "Fortune Biryani Special Rice",
+    "brand": "Fortune",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 86.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 86.5
+      }
+    ]
+  },
+  "fortune_biryani_special_rice_fortune_bigbasket": {
+    "productName": "Fortune Biryani Special Rice",
+    "brand": "Fortune",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 91
+      },
+      {
+        "date": "2025-12-12",
+        "price": 91
+      }
+    ]
+  },
+  "kohinoor_super_basmati_kohinoor_blinkit": {
+    "productName": "Kohinoor Super Basmati",
+    "brand": "Kohinoor",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 165.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 177
+      },
+      {
+        "date": "2025-11-28",
+        "price": 163.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 188
+      },
+      {
+        "date": "2025-11-30",
+        "price": 176.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 174.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 173
+      },
+      {
+        "date": "2025-12-03",
+        "price": 163.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 186
+      },
+      {
+        "date": "2025-12-05",
+        "price": 182.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 163
+      },
+      {
+        "date": "2025-12-07",
+        "price": 189
+      },
+      {
+        "date": "2025-12-08",
+        "price": 166
+      },
+      {
+        "date": "2025-12-09",
+        "price": 168.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 180.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 180.5
+      }
+    ]
+  },
+  "kohinoor_super_basmati_kohinoor_instamart": {
+    "productName": "Kohinoor Super Basmati",
+    "brand": "Kohinoor",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 195
+      },
+      {
+        "date": "2025-12-12",
+        "price": 195
+      }
+    ]
+  },
+  "kohinoor_super_basmati_kohinoor_zepto": {
+    "productName": "Kohinoor Super Basmati",
+    "brand": "Kohinoor",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 173.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 173.5
+      }
+    ]
+  },
+  "kohinoor_super_basmati_kohinoor_bigbasket": {
+    "productName": "Kohinoor Super Basmati",
+    "brand": "Kohinoor",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 186
+      },
+      {
+        "date": "2025-12-12",
+        "price": 186
+      }
+    ]
+  },
+  "india_gate_everyday_rice_india_gate_blinkit": {
+    "productName": "India Gate Everyday Rice",
+    "brand": "India Gate",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 115.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 110
+      },
+      {
+        "date": "2025-11-28",
+        "price": 104
+      },
+      {
+        "date": "2025-11-29",
+        "price": 102
+      },
+      {
+        "date": "2025-11-30",
+        "price": 111
+      },
+      {
+        "date": "2025-12-01",
+        "price": 114
+      },
+      {
+        "date": "2025-12-02",
+        "price": 117.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 103
+      },
+      {
+        "date": "2025-12-04",
+        "price": 116
+      },
+      {
+        "date": "2025-12-05",
+        "price": 116
+      },
+      {
+        "date": "2025-12-06",
+        "price": 100.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 116
+      },
+      {
+        "date": "2025-12-08",
+        "price": 117
+      },
+      {
+        "date": "2025-12-09",
+        "price": 113.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 109.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 109.5
+      }
+    ]
+  },
+  "india_gate_everyday_rice_india_gate_instamart": {
+    "productName": "India Gate Everyday Rice",
+    "brand": "India Gate",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 123.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 123.5
+      }
+    ]
+  },
+  "india_gate_everyday_rice_india_gate_zepto": {
+    "productName": "India Gate Everyday Rice",
+    "brand": "India Gate",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 115
+      },
+      {
+        "date": "2025-12-12",
+        "price": 115
+      }
+    ]
+  },
+  "india_gate_everyday_rice_india_gate_bigbasket": {
+    "productName": "India Gate Everyday Rice",
+    "brand": "India Gate",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 116
+      },
+      {
+        "date": "2025-12-12",
+        "price": 116
+      }
+    ]
+  },
+  "daawat_rozana_gold_daawat_blinkit": {
+    "productName": "Daawat Rozana Gold",
+    "brand": "Daawat",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 182.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 215.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 218
+      },
+      {
+        "date": "2025-11-29",
+        "price": 203
+      },
+      {
+        "date": "2025-11-30",
+        "price": 197
+      },
+      {
+        "date": "2025-12-01",
+        "price": 194
+      },
+      {
+        "date": "2025-12-02",
+        "price": 205.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 189
+      },
+      {
+        "date": "2025-12-04",
+        "price": 187.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 188
+      },
+      {
+        "date": "2025-12-06",
+        "price": 218.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 212.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 195.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 193
+      },
+      {
+        "date": "2025-12-10",
+        "price": 200
+      },
+      {
+        "date": "2025-12-12",
+        "price": 200
+      }
+    ]
+  },
+  "daawat_rozana_gold_daawat_instamart": {
+    "productName": "Daawat Rozana Gold",
+    "brand": "Daawat",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 192.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 192.5
+      }
+    ]
+  },
+  "daawat_rozana_gold_daawat_zepto": {
+    "productName": "Daawat Rozana Gold",
+    "brand": "Daawat",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 179.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 179.5
+      }
+    ]
+  },
+  "daawat_rozana_gold_daawat_bigbasket": {
+    "productName": "Daawat Rozana Gold",
+    "brand": "Daawat",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 188.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 188.5
+      }
+    ]
+  },
+  "fortune_sunflower_oil_fortune_blinkit": {
+    "productName": "Fortune Sunflower Oil",
+    "brand": "Fortune",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 136
+      },
+      {
+        "date": "2025-11-27",
+        "price": 159.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 139
+      },
+      {
+        "date": "2025-11-29",
+        "price": 148
+      },
+      {
+        "date": "2025-11-30",
+        "price": 146.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 139
+      },
+      {
+        "date": "2025-12-02",
+        "price": 137.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 136.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 158.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 154
+      },
+      {
+        "date": "2025-12-06",
+        "price": 136
+      },
+      {
+        "date": "2025-12-07",
+        "price": 135
+      },
+      {
+        "date": "2025-12-08",
+        "price": 142.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 140.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 148.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 148.5
+      }
+    ]
+  },
+  "fortune_rice_bran_oil_fortune_blinkit": {
+    "productName": "Fortune Rice Bran Oil",
+    "brand": "Fortune",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 172.5
+      }
+    ]
+  },
+  "fortune_sunflower_oil_fortune_instamart": {
+    "productName": "Fortune Sunflower Oil",
+    "brand": "Fortune",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 150
+      },
+      {
+        "date": "2025-12-12",
+        "price": 150
+      }
+    ]
+  },
+  "fortune_rice_bran_oil_fortune_instamart": {
+    "productName": "Fortune Rice Bran Oil",
+    "brand": "Fortune",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 166
+      }
+    ]
+  },
+  "fortune_sunflower_oil_fortune_zepto": {
+    "productName": "Fortune Sunflower Oil",
+    "brand": "Fortune",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 138.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 138.5
+      }
+    ]
+  },
+  "fortune_rice_bran_oil_fortune_zepto": {
+    "productName": "Fortune Rice Bran Oil",
+    "brand": "Fortune",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 164
+      }
+    ]
+  },
+  "fortune_sunflower_oil_fortune_bigbasket": {
+    "productName": "Fortune Sunflower Oil",
+    "brand": "Fortune",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 150
+      },
+      {
+        "date": "2025-12-12",
+        "price": 150
+      }
+    ]
+  },
+  "fortune_rice_bran_oil_fortune_bigbasket": {
+    "productName": "Fortune Rice Bran Oil",
+    "brand": "Fortune",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 162.5
+      }
+    ]
+  },
+  "saffola_gold_oil_saffola_blinkit": {
+    "productName": "Saffola Gold Oil",
+    "brand": "Saffola",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 121.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 145.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 136
+      },
+      {
+        "date": "2025-11-29",
+        "price": 137
+      },
+      {
+        "date": "2025-11-30",
+        "price": 128
+      },
+      {
+        "date": "2025-12-01",
+        "price": 129
+      },
+      {
+        "date": "2025-12-02",
+        "price": 145
+      },
+      {
+        "date": "2025-12-03",
+        "price": 125.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 127
+      },
+      {
+        "date": "2025-12-05",
+        "price": 134
+      },
+      {
+        "date": "2025-12-06",
+        "price": 146.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 129
+      },
+      {
+        "date": "2025-12-08",
+        "price": 126.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 147.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 135
+      },
+      {
+        "date": "2025-12-12",
+        "price": 135
+      }
+    ]
+  },
+  "saffola_gold_oil_saffola_instamart": {
+    "productName": "Saffola Gold Oil",
+    "brand": "Saffola",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 130
+      },
+      {
+        "date": "2025-12-12",
+        "price": 130
+      }
+    ]
+  },
+  "saffola_gold_oil_saffola_zepto": {
+    "productName": "Saffola Gold Oil",
+    "brand": "Saffola",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 122
+      },
+      {
+        "date": "2025-12-12",
+        "price": 122
+      }
+    ]
+  },
+  "saffola_gold_oil_saffola_bigbasket": {
+    "productName": "Saffola Gold Oil",
+    "brand": "Saffola",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 127
+      },
+      {
+        "date": "2025-12-12",
+        "price": 127
+      }
+    ]
+  },
+  "sundrop_heart_lite_oil_sundrop_blinkit": {
+    "productName": "Sundrop Heart Lite Oil",
+    "brand": "Sundrop",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 173.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 178.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 167
+      },
+      {
+        "date": "2025-11-29",
+        "price": 164
+      },
+      {
+        "date": "2025-11-30",
+        "price": 188
+      },
+      {
+        "date": "2025-12-01",
+        "price": 191
+      },
+      {
+        "date": "2025-12-02",
+        "price": 193.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 171
+      },
+      {
+        "date": "2025-12-04",
+        "price": 190
+      },
+      {
+        "date": "2025-12-05",
+        "price": 159
+      },
+      {
+        "date": "2025-12-06",
+        "price": 175
+      },
+      {
+        "date": "2025-12-07",
+        "price": 161.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 191
+      },
+      {
+        "date": "2025-12-09",
+        "price": 165.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 176.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 176.5
+      }
+    ]
+  },
+  "sundrop_heart_lite_oil_sundrop_instamart": {
+    "productName": "Sundrop Heart Lite Oil",
+    "brand": "Sundrop",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 190.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 190.5
+      }
+    ]
+  },
+  "sundrop_heart_lite_oil_sundrop_zepto": {
+    "productName": "Sundrop Heart Lite Oil",
+    "brand": "Sundrop",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 176.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 176.5
+      }
+    ]
+  },
+  "sundrop_heart_lite_oil_sundrop_bigbasket": {
+    "productName": "Sundrop Heart Lite Oil",
+    "brand": "Sundrop",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 181.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 181.5
+      }
+    ]
+  },
+  "dhara_refined_sunflower_oil_dhara_blinkit": {
+    "productName": "Dhara Refined Sunflower Oil",
+    "brand": "Dhara",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 150.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 152
+      },
+      {
+        "date": "2025-11-28",
+        "price": 139.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 128.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 127.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 143.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 137.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 137.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 152
+      },
+      {
+        "date": "2025-12-05",
+        "price": 140
+      },
+      {
+        "date": "2025-12-06",
+        "price": 127
+      },
+      {
+        "date": "2025-12-07",
+        "price": 147.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 130
+      },
+      {
+        "date": "2025-12-09",
+        "price": 133
+      },
+      {
+        "date": "2025-12-10",
+        "price": 139.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 139.5
+      }
+    ]
+  },
+  "dhara_refined_sunflower_oil_dhara_instamart": {
+    "productName": "Dhara Refined Sunflower Oil",
+    "brand": "Dhara",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 136.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 136.5
+      }
+    ]
+  },
+  "dhara_refined_sunflower_oil_dhara_zepto": {
+    "productName": "Dhara Refined Sunflower Oil",
+    "brand": "Dhara",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 125
+      },
+      {
+        "date": "2025-12-12",
+        "price": 125
+      }
+    ]
+  },
+  "dhara_refined_sunflower_oil_dhara_bigbasket": {
+    "productName": "Dhara Refined Sunflower Oil",
+    "brand": "Dhara",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 142
+      },
+      {
+        "date": "2025-12-12",
+        "price": 142
+      }
+    ]
+  },
+  "gemini_refined_sunflower_oil_gemini_blinkit": {
+    "productName": "Gemini Refined Sunflower Oil",
+    "brand": "Gemini",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 134
+      },
+      {
+        "date": "2025-11-27",
+        "price": 150
+      },
+      {
+        "date": "2025-11-28",
+        "price": 143.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 156.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 157
+      },
+      {
+        "date": "2025-12-01",
+        "price": 144.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 152.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 142.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 154
+      },
+      {
+        "date": "2025-12-05",
+        "price": 139.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 158
+      },
+      {
+        "date": "2025-12-07",
+        "price": 158.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 140.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 151
+      },
+      {
+        "date": "2025-12-10",
+        "price": 144.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 144.5
+      }
+    ]
+  },
+  "gemini_refined_sunflower_oil_gemini_instamart": {
+    "productName": "Gemini Refined Sunflower Oil",
+    "brand": "Gemini",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 139
+      },
+      {
+        "date": "2025-12-12",
+        "price": 139
+      }
+    ]
+  },
+  "gemini_refined_sunflower_oil_gemini_zepto": {
+    "productName": "Gemini Refined Sunflower Oil",
+    "brand": "Gemini",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 135
+      },
+      {
+        "date": "2025-12-12",
+        "price": 135
+      }
+    ]
+  },
+  "gemini_refined_sunflower_oil_gemini_bigbasket": {
+    "productName": "Gemini Refined Sunflower Oil",
+    "brand": "Gemini",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 136
+      },
+      {
+        "date": "2025-12-12",
+        "price": 136
+      }
+    ]
+  },
+  "cadbury_dairy_milk_cadbury_blinkit": {
+    "productName": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 83.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 87
+      },
+      {
+        "date": "2025-11-28",
+        "price": 89.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 77.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 81
+      },
+      {
+        "date": "2025-12-01",
+        "price": 87.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 82
+      },
+      {
+        "date": "2025-12-04",
+        "price": 86.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 89
+      },
+      {
+        "date": "2025-12-06",
+        "price": 77.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 92
+      },
+      {
+        "date": "2025-12-08",
+        "price": 84.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 87.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 85.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 85.5
+      }
+    ]
+  },
+  "cadbury_dairy_milk_cadbury_instamart": {
+    "productName": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 82.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 82.5
+      }
+    ]
+  },
+  "cadbury_dairy_milk_cadbury_zepto": {
+    "productName": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 73
+      },
+      {
+        "date": "2025-12-12",
+        "price": 73
+      }
+    ]
+  },
+  "cadbury_dairy_milk_cadbury_bigbasket": {
+    "productName": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 80.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 80.5
+      }
+    ]
+  },
+  "nestle_kitkat_nestle_blinkit": {
+    "productName": "Nestle Kitkat",
+    "brand": "Nestle",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 77.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 75.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 71.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 73
+      },
+      {
+        "date": "2025-11-30",
+        "price": 72
+      },
+      {
+        "date": "2025-12-01",
+        "price": 65.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 73.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 74.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 77.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 70
+      },
+      {
+        "date": "2025-12-06",
+        "price": 75
+      },
+      {
+        "date": "2025-12-07",
+        "price": 76.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 77.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 74
+      },
+      {
+        "date": "2025-12-10",
+        "price": 71
+      },
+      {
+        "date": "2025-12-12",
+        "price": 71
+      }
+    ]
+  },
+  "nestle_kitkat_nestle_instamart": {
+    "productName": "Nestle Kitkat",
+    "brand": "Nestle",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 72
+      },
+      {
+        "date": "2025-12-12",
+        "price": 72
+      }
+    ]
+  },
+  "nestle_kitkat_nestle_zepto": {
+    "productName": "Nestle Kitkat",
+    "brand": "Nestle",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 61.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 61.5
+      }
+    ]
+  },
+  "nestle_kitkat_nestle_bigbasket": {
+    "productName": "Nestle Kitkat",
+    "brand": "Nestle",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 72
+      },
+      {
+        "date": "2025-12-12",
+        "price": 72
+      }
+    ]
+  },
+  "cadbury_5_star_cadbury_blinkit": {
+    "productName": "Cadbury 5 Star",
+    "brand": "Cadbury",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 95
+      },
+      {
+        "date": "2025-11-27",
+        "price": 89
+      },
+      {
+        "date": "2025-11-28",
+        "price": 94
+      },
+      {
+        "date": "2025-11-29",
+        "price": 95
+      },
+      {
+        "date": "2025-11-30",
+        "price": 90.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 102.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 97
+      },
+      {
+        "date": "2025-12-03",
+        "price": 95
+      },
+      {
+        "date": "2025-12-04",
+        "price": 98.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 96.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 97
+      },
+      {
+        "date": "2025-12-07",
+        "price": 92.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 90.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 92
+      },
+      {
+        "date": "2025-12-10",
+        "price": 96.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 96.5
+      }
+    ]
+  },
+  "cadbury_5_star_cadbury_instamart": {
+    "productName": "Cadbury 5 Star",
+    "brand": "Cadbury",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 97.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 97.5
+      }
+    ]
+  },
+  "cadbury_5_star_cadbury_zepto": {
+    "productName": "Cadbury 5 Star",
+    "brand": "Cadbury",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 92.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 92.5
+      }
+    ]
+  },
+  "cadbury_5_star_cadbury_bigbasket": {
+    "productName": "Cadbury 5 Star",
+    "brand": "Cadbury",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 97.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 97.5
+      }
+    ]
+  },
+  "ferrero_rocher_ferrero_blinkit": {
+    "productName": "Ferrero Rocher",
+    "brand": "Ferrero",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 72.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 71.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 76.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 78.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 76
+      },
+      {
+        "date": "2025-12-01",
+        "price": 71.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 73
+      },
+      {
+        "date": "2025-12-03",
+        "price": 79
+      },
+      {
+        "date": "2025-12-04",
+        "price": 76.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 68.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 66
+      },
+      {
+        "date": "2025-12-07",
+        "price": 70.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 72
+      },
+      {
+        "date": "2025-12-09",
+        "price": 69.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 73
+      },
+      {
+        "date": "2025-12-12",
+        "price": 73
+      }
+    ]
+  },
+  "ferrero_rocher_ferrero_instamart": {
+    "productName": "Ferrero Rocher",
+    "brand": "Ferrero",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 70
+      },
+      {
+        "date": "2025-12-12",
+        "price": 70
+      }
+    ]
+  },
+  "ferrero_rocher_ferrero_zepto": {
+    "productName": "Ferrero Rocher",
+    "brand": "Ferrero",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 62
+      },
+      {
+        "date": "2025-12-12",
+        "price": 62
+      }
+    ]
+  },
+  "ferrero_rocher_ferrero_bigbasket": {
+    "productName": "Ferrero Rocher",
+    "brand": "Ferrero",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 68.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 68.5
+      }
+    ]
+  },
+  "cadbury_bournville_cadbury_blinkit": {
+    "productName": "Cadbury Bournville",
+    "brand": "Cadbury",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 53
+      },
+      {
+        "date": "2025-11-27",
+        "price": 52.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 55
+      },
+      {
+        "date": "2025-11-29",
+        "price": 53
+      },
+      {
+        "date": "2025-11-30",
+        "price": 52.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 49
+      },
+      {
+        "date": "2025-12-02",
+        "price": 48
+      },
+      {
+        "date": "2025-12-03",
+        "price": 48
+      },
+      {
+        "date": "2025-12-04",
+        "price": 52
+      },
+      {
+        "date": "2025-12-05",
+        "price": 54.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 55
+      },
+      {
+        "date": "2025-12-07",
+        "price": 48.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 51.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 51.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 52
+      },
+      {
+        "date": "2025-12-12",
+        "price": 52
+      }
+    ]
+  },
+  "cadbury_bournville_cadbury_instamart": {
+    "productName": "Cadbury Bournville",
+    "brand": "Cadbury",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 58.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 58.5
+      }
+    ]
+  },
+  "cadbury_bournville_cadbury_zepto": {
+    "productName": "Cadbury Bournville",
+    "brand": "Cadbury",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 51.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 51.5
+      }
+    ]
+  },
+  "cadbury_bournville_cadbury_bigbasket": {
+    "productName": "Cadbury Bournville",
+    "brand": "Cadbury",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 55
+      },
+      {
+        "date": "2025-12-12",
+        "price": 55
+      }
+    ]
+  },
+  "amul_dark_chocolate_amul_blinkit": {
+    "productName": "Amul Dark Chocolate",
+    "brand": "Amul",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 69.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 67.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 62
+      },
+      {
+        "date": "2025-11-29",
+        "price": 62
+      },
+      {
+        "date": "2025-11-30",
+        "price": 64
+      },
+      {
+        "date": "2025-12-01",
+        "price": 60
+      },
+      {
+        "date": "2025-12-02",
+        "price": 69.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 62.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 69.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 67.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 62.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 63
+      },
+      {
+        "date": "2025-12-08",
+        "price": 69.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 69.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 63.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 63.5
+      }
+    ]
+  },
+  "amul_dark_chocolate_amul_instamart": {
+    "productName": "Amul Dark Chocolate",
+    "brand": "Amul",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 63.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 63.5
+      }
+    ]
+  },
+  "amul_dark_chocolate_amul_zepto": {
+    "productName": "Amul Dark Chocolate",
+    "brand": "Amul",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 60.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 60.5
+      }
+    ]
+  },
+  "amul_dark_chocolate_amul_bigbasket": {
+    "productName": "Amul Dark Chocolate",
+    "brand": "Amul",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 61.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 61.5
+      }
+    ]
+  },
+  "nestle_munch_nestle_blinkit": {
+    "productName": "Nestle Munch",
+    "brand": "Nestle",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 56
+      },
+      {
+        "date": "2025-11-27",
+        "price": 56
+      },
+      {
+        "date": "2025-11-28",
+        "price": 57.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 58.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 62
+      },
+      {
+        "date": "2025-12-01",
+        "price": 58.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 56.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 52.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 52.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 56
+      },
+      {
+        "date": "2025-12-06",
+        "price": 59.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 56.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 55
+      },
+      {
+        "date": "2025-12-09",
+        "price": 60
+      },
+      {
+        "date": "2025-12-10",
+        "price": 57.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 57.5
+      }
+    ]
+  },
+  "nestle_munch_nestle_instamart": {
+    "productName": "Nestle Munch",
+    "brand": "Nestle",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 63.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 63.5
+      }
+    ]
+  },
+  "nestle_munch_nestle_zepto": {
+    "productName": "Nestle Munch",
+    "brand": "Nestle",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 56.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 56.5
+      }
+    ]
+  },
+  "nestle_munch_nestle_bigbasket": {
+    "productName": "Nestle Munch",
+    "brand": "Nestle",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 56
+      },
+      {
+        "date": "2025-12-12",
+        "price": 56
+      }
+    ]
+  },
+  "cadbury_silk_cadbury_blinkit": {
+    "productName": "Cadbury Silk",
+    "brand": "Cadbury",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 106
+      },
+      {
+        "date": "2025-11-27",
+        "price": 106
+      },
+      {
+        "date": "2025-11-28",
+        "price": 107.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 102.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 96.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 106
+      },
+      {
+        "date": "2025-12-02",
+        "price": 99.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 97.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 99
+      },
+      {
+        "date": "2025-12-05",
+        "price": 101.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 93
+      },
+      {
+        "date": "2025-12-07",
+        "price": 101.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 95
+      },
+      {
+        "date": "2025-12-09",
+        "price": 107.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 101
+      },
+      {
+        "date": "2025-12-12",
+        "price": 101
+      }
+    ]
+  },
+  "cadbury_silk_cadbury_instamart": {
+    "productName": "Cadbury Silk",
+    "brand": "Cadbury",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 109
+      },
+      {
+        "date": "2025-12-12",
+        "price": 109
+      }
+    ]
+  },
+  "cadbury_silk_cadbury_zepto": {
+    "productName": "Cadbury Silk",
+    "brand": "Cadbury",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 93
+      },
+      {
+        "date": "2025-12-12",
+        "price": 93
+      }
+    ]
+  },
+  "cadbury_silk_cadbury_bigbasket": {
+    "productName": "Cadbury Silk",
+    "brand": "Cadbury",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 104
+      },
+      {
+        "date": "2025-12-12",
+        "price": 104
+      }
+    ]
+  },
+  "snickers_peanut_bar_snickers_blinkit": {
+    "productName": "Snickers Peanut Bar",
+    "brand": "Snickers",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 99
+      },
+      {
+        "date": "2025-11-27",
+        "price": 106.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 104
+      },
+      {
+        "date": "2025-11-29",
+        "price": 94.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 92.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 108.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 102
+      },
+      {
+        "date": "2025-12-03",
+        "price": 94
+      },
+      {
+        "date": "2025-12-04",
+        "price": 101
+      },
+      {
+        "date": "2025-12-05",
+        "price": 95
+      },
+      {
+        "date": "2025-12-06",
+        "price": 89.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 103.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 99.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 93.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 99
+      },
+      {
+        "date": "2025-12-12",
+        "price": 99
+      }
+    ]
+  },
+  "snickers_peanut_bar_snickers_instamart": {
+    "productName": "Snickers Peanut Bar",
+    "brand": "Snickers",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 102
+      },
+      {
+        "date": "2025-12-12",
+        "price": 102
+      }
+    ]
+  },
+  "snickers_peanut_bar_snickers_zepto": {
+    "productName": "Snickers Peanut Bar",
+    "brand": "Snickers",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 95
+      },
+      {
+        "date": "2025-12-12",
+        "price": 95
+      }
+    ]
+  },
+  "snickers_peanut_bar_snickers_bigbasket": {
+    "productName": "Snickers Peanut Bar",
+    "brand": "Snickers",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 95
+      },
+      {
+        "date": "2025-12-12",
+        "price": 95
+      }
+    ]
+  },
+  "mars_chocolate_bar_mars_blinkit": {
+    "productName": "Mars Chocolate Bar",
+    "brand": "Mars",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 51.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 54.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 57
+      },
+      {
+        "date": "2025-11-29",
+        "price": 60.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 54
+      },
+      {
+        "date": "2025-12-01",
+        "price": 53.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 55
+      },
+      {
+        "date": "2025-12-03",
+        "price": 59
+      },
+      {
+        "date": "2025-12-04",
+        "price": 56
+      },
+      {
+        "date": "2025-12-05",
+        "price": 59.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 58.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 55
+      },
+      {
+        "date": "2025-12-08",
+        "price": 54.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 57
+      },
+      {
+        "date": "2025-12-10",
+        "price": 56.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 56.5
+      }
+    ]
+  },
+  "mars_chocolate_bar_mars_instamart": {
+    "productName": "Mars Chocolate Bar",
+    "brand": "Mars",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 60.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 60.5
+      }
+    ]
+  },
+  "mars_chocolate_bar_mars_zepto": {
+    "productName": "Mars Chocolate Bar",
+    "brand": "Mars",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 54
+      },
+      {
+        "date": "2025-12-12",
+        "price": 54
+      }
+    ]
+  },
+  "mars_chocolate_bar_mars_bigbasket": {
+    "productName": "Mars Chocolate Bar",
+    "brand": "Mars",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 55.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 55.5
+      }
+    ]
+  },
+  "apple_shimla_fresh_blinkit": {
+    "productName": "Apple Shimla",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 134.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 142
+      },
+      {
+        "date": "2025-11-28",
+        "price": 151.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 125.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 137.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 142
+      },
+      {
+        "date": "2025-12-02",
+        "price": 147
+      },
+      {
+        "date": "2025-12-03",
+        "price": 150
+      },
+      {
+        "date": "2025-12-04",
+        "price": 147
+      },
+      {
+        "date": "2025-12-05",
+        "price": 141.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 144
+      },
+      {
+        "date": "2025-12-07",
+        "price": 151
+      },
+      {
+        "date": "2025-12-08",
+        "price": 135
+      },
+      {
+        "date": "2025-12-09",
+        "price": 147.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 138.5
+      }
+    ]
+  },
+  "apple_kashmiri_fresh_blinkit": {
+    "productName": "Apple Kashmiri",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 200
+      }
+    ]
+  },
+  "apple_royal_gala_fresh_blinkit": {
+    "productName": "Apple Royal Gala",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 134
+      }
+    ]
+  },
+  "apple_shimla_fresh_instamart": {
+    "productName": "Apple Shimla",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 150
+      }
+    ]
+  },
+  "apple_kashmiri_fresh_instamart": {
+    "productName": "Apple Kashmiri",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 206
+      }
+    ]
+  },
+  "apple_royal_gala_fresh_instamart": {
+    "productName": "Apple Royal Gala",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 141
+      }
+    ]
+  },
+  "apple_shimla_fresh_zepto": {
+    "productName": "Apple Shimla",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 134.5
+      }
+    ]
+  },
+  "apple_kashmiri_fresh_zepto": {
+    "productName": "Apple Kashmiri",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 196
+      }
+    ]
+  },
+  "apple_royal_gala_fresh_zepto": {
+    "productName": "Apple Royal Gala",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 125
+      }
+    ]
+  },
+  "apple_shimla_fresh_bigbasket": {
+    "productName": "Apple Shimla",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 143
+      }
+    ]
+  },
+  "apple_kashmiri_fresh_bigbasket": {
+    "productName": "Apple Kashmiri",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 191.5
+      }
+    ]
+  },
+  "apple_royal_gala_fresh_bigbasket": {
+    "productName": "Apple Royal Gala",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 139.5
+      }
+    ]
+  },
+  "apple_fuji_fresh_blinkit": {
+    "productName": "Apple Fuji",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 163.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 168
+      },
+      {
+        "date": "2025-11-28",
+        "price": 166
+      },
+      {
+        "date": "2025-11-29",
+        "price": 180.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 178.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 176
+      },
+      {
+        "date": "2025-12-02",
+        "price": 188.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 167
+      },
+      {
+        "date": "2025-12-04",
+        "price": 173.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 159.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 164
+      },
+      {
+        "date": "2025-12-07",
+        "price": 175.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 165.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 169.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 171.5
+      }
+    ]
+  },
+  "apple_fuji_fresh_instamart": {
+    "productName": "Apple Fuji",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 185
+      }
+    ]
+  },
+  "apple_fuji_fresh_zepto": {
+    "productName": "Apple Fuji",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 159.5
+      }
+    ]
+  },
+  "apple_fuji_fresh_bigbasket": {
+    "productName": "Apple Fuji",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 176.5
+      }
+    ]
+  },
+  "everest_turmeric_powder_everest_blinkit": {
+    "productName": "Everest Turmeric Powder",
+    "brand": "Everest",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 43
+      },
+      {
+        "date": "2025-11-27",
+        "price": 48
+      },
+      {
+        "date": "2025-11-28",
+        "price": 47
+      },
+      {
+        "date": "2025-11-29",
+        "price": 47
+      },
+      {
+        "date": "2025-11-30",
+        "price": 47
+      },
+      {
+        "date": "2025-12-01",
+        "price": 44.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 42.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 41
+      },
+      {
+        "date": "2025-12-04",
+        "price": 49
+      },
+      {
+        "date": "2025-12-05",
+        "price": 48
+      },
+      {
+        "date": "2025-12-06",
+        "price": 49
+      },
+      {
+        "date": "2025-12-07",
+        "price": 43.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 47.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 44
+      },
+      {
+        "date": "2025-12-10",
+        "price": 45
+      },
+      {
+        "date": "2025-12-12",
+        "price": 45
+      }
+    ]
+  },
+  "everest_turmeric_powder_everest_instamart": {
+    "productName": "Everest Turmeric Powder",
+    "brand": "Everest",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 46
+      },
+      {
+        "date": "2025-12-12",
+        "price": 46
+      }
+    ]
+  },
+  "everest_turmeric_powder_everest_zepto": {
+    "productName": "Everest Turmeric Powder",
+    "brand": "Everest",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 46.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 46.5
+      }
+    ]
+  },
+  "everest_turmeric_powder_everest_bigbasket": {
+    "productName": "Everest Turmeric Powder",
+    "brand": "Everest",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 47.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 47.5
+      }
+    ]
+  },
+  "onion_fresh_blinkit": {
+    "productName": "Onion",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 42.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 46.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 45
+      },
+      {
+        "date": "2025-11-29",
+        "price": 42
+      },
+      {
+        "date": "2025-11-30",
+        "price": 44
+      },
+      {
+        "date": "2025-12-01",
+        "price": 46
+      },
+      {
+        "date": "2025-12-02",
+        "price": 42
+      },
+      {
+        "date": "2025-12-03",
+        "price": 46.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 44.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 47.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 49.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 50
+      },
+      {
+        "date": "2025-12-08",
+        "price": 43
+      },
+      {
+        "date": "2025-12-09",
+        "price": 49
+      },
+      {
+        "date": "2025-12-10",
+        "price": 45.5
+      }
+    ]
+  },
+  "onion_red_fresh_blinkit": {
+    "productName": "Onion Red",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 40
+      }
+    ]
+  },
+  "onion_fresh_instamart": {
+    "productName": "Onion",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 45.5
+      }
+    ]
+  },
+  "onion_red_fresh_instamart": {
+    "productName": "Onion Red",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 42
+      }
+    ]
+  },
+  "onion_fresh_zepto": {
+    "productName": "Onion",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 43
+      }
+    ]
+  },
+  "onion_red_fresh_zepto": {
+    "productName": "Onion Red",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 37
+      }
+    ]
+  },
+  "onion_fresh_bigbasket": {
+    "productName": "Onion",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 44
+      }
+    ]
+  },
+  "onion_red_fresh_bigbasket": {
+    "productName": "Onion Red",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 41.5
+      }
+    ]
+  },
+  "onion_small_fresh_blinkit": {
+    "productName": "Onion Small",
+    "brand": "Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-26",
+        "price": 43.5
+      },
+      {
+        "date": "2025-11-27",
+        "price": 46
+      },
+      {
+        "date": "2025-11-28",
+        "price": 39.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 45
+      },
+      {
+        "date": "2025-11-30",
+        "price": 44
+      },
+      {
+        "date": "2025-12-01",
+        "price": 43
+      },
+      {
+        "date": "2025-12-02",
+        "price": 41
+      },
+      {
+        "date": "2025-12-03",
+        "price": 45
+      },
+      {
+        "date": "2025-12-04",
+        "price": 42
+      },
+      {
+        "date": "2025-12-05",
+        "price": 46
+      },
+      {
+        "date": "2025-12-06",
+        "price": 41.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 47
+      },
+      {
+        "date": "2025-12-08",
+        "price": 43
+      },
+      {
+        "date": "2025-12-09",
+        "price": 48
+      },
+      {
+        "date": "2025-12-10",
+        "price": 43.5
+      }
+    ]
+  },
+  "onion_small_fresh_instamart": {
+    "productName": "Onion Small",
+    "brand": "Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 43
+      }
+    ]
+  },
+  "onion_small_fresh_zepto": {
+    "productName": "Onion Small",
+    "brand": "Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 41.5
+      }
+    ]
+  },
+  "onion_small_fresh_bigbasket": {
+    "productName": "Onion Small",
+    "brand": "Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-10",
+        "price": 44.5
+      }
+    ]
+  },
+  "premium_lady_finger_generic_blinkit": {
+    "productName": "Premium lady finger",
+    "brand": "Generic",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 60
+      },
+      {
+        "date": "2025-11-28",
+        "price": 60
+      },
+      {
+        "date": "2025-11-29",
+        "price": 57.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 60.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 56.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 62
+      },
+      {
+        "date": "2025-12-03",
+        "price": 54
+      },
+      {
+        "date": "2025-12-04",
+        "price": 58
+      },
+      {
+        "date": "2025-12-05",
+        "price": 55.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 59
+      },
+      {
+        "date": "2025-12-07",
+        "price": 59
+      },
+      {
+        "date": "2025-12-08",
+        "price": 55
+      },
+      {
+        "date": "2025-12-09",
+        "price": 56
+      },
+      {
+        "date": "2025-12-10",
+        "price": 58
+      },
+      {
+        "date": "2025-12-11",
+        "price": 59.5
+      }
+    ]
+  },
+  "premium_lady_finger_generic_instamart": {
+    "productName": "Premium lady finger",
+    "brand": "Generic",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 65.5
+      }
+    ]
+  },
+  "premium_lady_finger_generic_zepto": {
+    "productName": "Premium lady finger",
+    "brand": "Generic",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 54.5
+      }
+    ]
+  },
+  "premium_lady_finger_generic_bigbasket": {
+    "productName": "Premium lady finger",
+    "brand": "Generic",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 58
+      }
+    ]
+  },
+  "fresh_lady_finger_farm_fresh_blinkit": {
+    "productName": "Fresh lady finger",
+    "brand": "Farm Fresh",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 75.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 76
+      },
+      {
+        "date": "2025-11-29",
+        "price": 76
+      },
+      {
+        "date": "2025-11-30",
+        "price": 72.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 81.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 85
+      },
+      {
+        "date": "2025-12-04",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 84.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 74.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 70.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 79
+      },
+      {
+        "date": "2025-12-09",
+        "price": 74.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 83
+      },
+      {
+        "date": "2025-12-11",
+        "price": 77.5
+      }
+    ]
+  },
+  "fresh_lady_finger_farm_fresh_instamart": {
+    "productName": "Fresh lady finger",
+    "brand": "Farm Fresh",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 79
+      }
+    ]
+  },
+  "fresh_lady_finger_farm_fresh_zepto": {
+    "productName": "Fresh lady finger",
+    "brand": "Farm Fresh",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 74.5
+      }
+    ]
+  },
+  "fresh_lady_finger_farm_fresh_bigbasket": {
+    "productName": "Fresh lady finger",
+    "brand": "Farm Fresh",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 81.5
+      }
+    ]
+  },
+  "organic_lady_finger_organic_india_blinkit": {
+    "productName": "Organic lady finger",
+    "brand": "Organic India",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 88
+      },
+      {
+        "date": "2025-11-28",
+        "price": 93.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 92
+      },
+      {
+        "date": "2025-11-30",
+        "price": 88
+      },
+      {
+        "date": "2025-12-01",
+        "price": 86
+      },
+      {
+        "date": "2025-12-02",
+        "price": 86
+      },
+      {
+        "date": "2025-12-03",
+        "price": 88
+      },
+      {
+        "date": "2025-12-04",
+        "price": 91.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 91
+      },
+      {
+        "date": "2025-12-06",
+        "price": 93
+      },
+      {
+        "date": "2025-12-07",
+        "price": 80.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 85
+      },
+      {
+        "date": "2025-12-09",
+        "price": 85.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 78.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 85.5
+      }
+    ]
+  },
+  "organic_lady_finger_organic_india_instamart": {
+    "productName": "Organic lady finger",
+    "brand": "Organic India",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 83.5
+      }
+    ]
+  },
+  "organic_lady_finger_organic_india_zepto": {
+    "productName": "Organic lady finger",
+    "brand": "Organic India",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 81
+      }
+    ]
+  },
+  "organic_lady_finger_organic_india_bigbasket": {
+    "productName": "Organic lady finger",
+    "brand": "Organic India",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 87
+      }
+    ]
+  },
+  "select_lady_finger_store_brand_blinkit": {
+    "productName": "Select lady finger",
+    "brand": "Store Brand",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 76.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 82
+      },
+      {
+        "date": "2025-11-29",
+        "price": 89
+      },
+      {
+        "date": "2025-11-30",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 83.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 76.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 79
+      },
+      {
+        "date": "2025-12-05",
+        "price": 87
+      },
+      {
+        "date": "2025-12-06",
+        "price": 76
+      },
+      {
+        "date": "2025-12-07",
+        "price": 78
+      },
+      {
+        "date": "2025-12-08",
+        "price": 78.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 77.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 74.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 81.5
+      }
+    ]
+  },
+  "select_lady_finger_store_brand_instamart": {
+    "productName": "Select lady finger",
+    "brand": "Store Brand",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 83
+      }
+    ]
+  },
+  "select_lady_finger_store_brand_zepto": {
+    "productName": "Select lady finger",
+    "brand": "Store Brand",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 84.5
+      }
+    ]
+  },
+  "select_lady_finger_store_brand_bigbasket": {
+    "productName": "Select lady finger",
+    "brand": "Store Brand",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 85.5
+      }
+    ]
+  },
+  "classic_lady_finger_heritage_blinkit": {
+    "productName": "Classic lady finger",
+    "brand": "Heritage",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 82.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 78.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 74
+      },
+      {
+        "date": "2025-11-30",
+        "price": 89
+      },
+      {
+        "date": "2025-12-01",
+        "price": 83
+      },
+      {
+        "date": "2025-12-02",
+        "price": 75
+      },
+      {
+        "date": "2025-12-03",
+        "price": 79
+      },
+      {
+        "date": "2025-12-04",
+        "price": 87.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 84
+      },
+      {
+        "date": "2025-12-06",
+        "price": 85
+      },
+      {
+        "date": "2025-12-07",
+        "price": 80
+      },
+      {
+        "date": "2025-12-08",
+        "price": 80
+      },
+      {
+        "date": "2025-12-09",
+        "price": 85
+      },
+      {
+        "date": "2025-12-10",
+        "price": 88.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 81
+      }
+    ]
+  },
+  "classic_lady_finger_heritage_instamart": {
+    "productName": "Classic lady finger",
+    "brand": "Heritage",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 85
+      }
+    ]
+  },
+  "classic_lady_finger_heritage_zepto": {
+    "productName": "Classic lady finger",
+    "brand": "Heritage",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 74.5
+      }
+    ]
+  },
+  "classic_lady_finger_heritage_bigbasket": {
+    "productName": "Classic lady finger",
+    "brand": "Heritage",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 84
+      }
+    ]
+  },
+  "best_lady_finger_top_choice_blinkit": {
+    "productName": "Best lady finger",
+    "brand": "Top Choice",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 81.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 70.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 82.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 70
+      },
+      {
+        "date": "2025-12-01",
+        "price": 77
+      },
+      {
+        "date": "2025-12-02",
+        "price": 72
+      },
+      {
+        "date": "2025-12-03",
+        "price": 77.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 72
+      },
+      {
+        "date": "2025-12-05",
+        "price": 74
+      },
+      {
+        "date": "2025-12-06",
+        "price": 79.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 69
+      },
+      {
+        "date": "2025-12-08",
+        "price": 72
+      },
+      {
+        "date": "2025-12-09",
+        "price": 74
+      },
+      {
+        "date": "2025-12-10",
+        "price": 75.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 75
+      }
+    ]
+  },
+  "best_lady_finger_top_choice_instamart": {
+    "productName": "Best lady finger",
+    "brand": "Top Choice",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 77.5
+      }
+    ]
+  },
+  "best_lady_finger_top_choice_zepto": {
+    "productName": "Best lady finger",
+    "brand": "Top Choice",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 70
+      }
+    ]
+  },
+  "best_lady_finger_top_choice_bigbasket": {
+    "productName": "Best lady finger",
+    "brand": "Top Choice",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 72
+      }
+    ]
+  },
+  "britannia_bread_100%_whole_wheat_britannia_blinkit": {
+    "productName": "Britannia Bread 100% Whole Wheat",
+    "brand": "Britannia",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 32.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 31
+      },
+      {
+        "date": "2025-11-29",
+        "price": 34
+      },
+      {
+        "date": "2025-11-30",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 35
+      },
+      {
+        "date": "2025-12-03",
+        "price": 35
+      },
+      {
+        "date": "2025-12-04",
+        "price": 31
+      },
+      {
+        "date": "2025-12-05",
+        "price": 32
+      },
+      {
+        "date": "2025-12-06",
+        "price": 29.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 34.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 32
+      },
+      {
+        "date": "2025-12-10",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 33
+      }
+    ]
+  },
+  "britannia_bread_100%_whole_wheat_britannia_instamart": {
+    "productName": "Britannia Bread 100% Whole Wheat",
+    "brand": "Britannia",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 35.5
+      }
+    ]
+  },
+  "britannia_bread_100%_whole_wheat_britannia_zepto": {
+    "productName": "Britannia Bread 100% Whole Wheat",
+    "brand": "Britannia",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 31
+      }
+    ]
+  },
+  "britannia_bread_100%_whole_wheat_britannia_bigbasket": {
+    "productName": "Britannia Bread 100% Whole Wheat",
+    "brand": "Britannia",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 32.5
+      }
+    ]
+  },
+  "modern_bread_white_modern_blinkit": {
+    "productName": "Modern Bread White",
+    "brand": "Modern",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 36.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 35
+      },
+      {
+        "date": "2025-11-29",
+        "price": 39.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 39
+      },
+      {
+        "date": "2025-12-01",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 39
+      },
+      {
+        "date": "2025-12-06",
+        "price": 35
+      },
+      {
+        "date": "2025-12-07",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 36
+      },
+      {
+        "date": "2025-12-09",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 36
+      },
+      {
+        "date": "2025-12-11",
+        "price": 37
+      }
+    ]
+  },
+  "modern_bread_white_modern_instamart": {
+    "productName": "Modern Bread White",
+    "brand": "Modern",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 38
+      }
+    ]
+  },
+  "modern_bread_white_modern_zepto": {
+    "productName": "Modern Bread White",
+    "brand": "Modern",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 34.5
+      }
+    ]
+  },
+  "modern_bread_white_modern_bigbasket": {
+    "productName": "Modern Bread White",
+    "brand": "Modern",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 39
+      }
+    ]
+  },
+  "harvest_gold_bread_harvest_gold_blinkit": {
+    "productName": "Harvest Gold Bread",
+    "brand": "Harvest Gold",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 37
+      },
+      {
+        "date": "2025-11-28",
+        "price": 36
+      },
+      {
+        "date": "2025-11-29",
+        "price": 33
+      },
+      {
+        "date": "2025-11-30",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 38
+      },
+      {
+        "date": "2025-12-03",
+        "price": 36.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 37.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 34
+      },
+      {
+        "date": "2025-12-07",
+        "price": 32.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 32
+      },
+      {
+        "date": "2025-12-09",
+        "price": 35.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 31.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 34.5
+      }
+    ]
+  },
+  "harvest_gold_bread_harvest_gold_instamart": {
+    "productName": "Harvest Gold Bread",
+    "brand": "Harvest Gold",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 38
+      }
+    ]
+  },
+  "harvest_gold_bread_harvest_gold_zepto": {
+    "productName": "Harvest Gold Bread",
+    "brand": "Harvest Gold",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 33
+      }
+    ]
+  },
+  "harvest_gold_bread_harvest_gold_bigbasket": {
+    "productName": "Harvest Gold Bread",
+    "brand": "Harvest Gold",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 34
+      }
+    ]
+  },
+  "english_oven_brown_bread_english_oven_blinkit": {
+    "productName": "English Oven Brown Bread",
+    "brand": "English Oven",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 46.5
+      },
+      {
+        "date": "2025-11-28",
+        "price": 46.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 53.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 52.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 44
+      },
+      {
+        "date": "2025-12-02",
+        "price": 49
+      },
+      {
+        "date": "2025-12-03",
+        "price": 48.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 49
+      },
+      {
+        "date": "2025-12-05",
+        "price": 44.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 52
+      },
+      {
+        "date": "2025-12-07",
+        "price": 52
+      },
+      {
+        "date": "2025-12-08",
+        "price": 53.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 44.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 52.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 49
+      }
+    ]
+  },
+  "english_oven_brown_bread_english_oven_instamart": {
+    "productName": "English Oven Brown Bread",
+    "brand": "English Oven",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 49.5
+      }
+    ]
+  },
+  "english_oven_brown_bread_english_oven_zepto": {
+    "productName": "English Oven Brown Bread",
+    "brand": "English Oven",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 45.5
+      }
+    ]
+  },
+  "english_oven_brown_bread_english_oven_bigbasket": {
+    "productName": "English Oven Brown Bread",
+    "brand": "English Oven",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 49.5
+      }
+    ]
+  },
+  "kitty_bread_whole_wheat_kitty_blinkit": {
+    "productName": "Kitty Bread Whole Wheat",
+    "brand": "Kitty",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-27",
+        "price": 33
+      },
+      {
+        "date": "2025-11-28",
+        "price": 35.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 30
+      },
+      {
+        "date": "2025-11-30",
+        "price": 31
+      },
+      {
+        "date": "2025-12-01",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 34
+      },
+      {
+        "date": "2025-12-04",
+        "price": 32
+      },
+      {
+        "date": "2025-12-05",
+        "price": 35
+      },
+      {
+        "date": "2025-12-06",
+        "price": 33.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 34
+      },
+      {
+        "date": "2025-12-08",
+        "price": 30.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 31
+      },
+      {
+        "date": "2025-12-10",
+        "price": 33
+      },
+      {
+        "date": "2025-12-11",
+        "price": 32.5
+      }
+    ]
+  },
+  "kitty_bread_whole_wheat_kitty_instamart": {
+    "productName": "Kitty Bread Whole Wheat",
+    "brand": "Kitty",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 33
+      }
+    ]
+  },
+  "kitty_bread_whole_wheat_kitty_zepto": {
+    "productName": "Kitty Bread Whole Wheat",
+    "brand": "Kitty",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 31.5
+      }
+    ]
+  },
+  "kitty_bread_whole_wheat_kitty_bigbasket": {
+    "productName": "Kitty Bread Whole Wheat",
+    "brand": "Kitty",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-11",
+        "price": 34
+      }
+    ]
+  },
+  "mdh_deggi_mirch_mdh_blinkit": {
+    "productName": "MDH Deggi Mirch",
+    "brand": "MDH",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-28",
+        "price": 40.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 42.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 42.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 41.5
+      },
+      {
+        "date": "2025-12-02",
+        "price": 39.5
+      },
+      {
+        "date": "2025-12-03",
+        "price": 42.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 43.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 38.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 44.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 42.5
+      },
+      {
+        "date": "2025-12-08",
+        "price": 40.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 45
+      },
+      {
+        "date": "2025-12-10",
+        "price": 42.5
+      },
+      {
+        "date": "2025-12-11",
+        "price": 39.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 41.5
+      }
+    ]
+  },
+  "mdh_deggi_mirch_mdh_instamart": {
+    "productName": "MDH Deggi Mirch",
+    "brand": "MDH",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 41
+      }
+    ]
+  },
+  "mdh_deggi_mirch_mdh_zepto": {
+    "productName": "MDH Deggi Mirch",
+    "brand": "MDH",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 36.5
+      }
+    ]
+  },
+  "mdh_deggi_mirch_mdh_bigbasket": {
+    "productName": "MDH Deggi Mirch",
+    "brand": "MDH",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 42.5
+      }
+    ]
+  },
+  "catch_garam_masala_catch_blinkit": {
+    "productName": "Catch Garam Masala",
+    "brand": "Catch",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-28",
+        "price": 55.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 55.5
+      },
+      {
+        "date": "2025-11-30",
+        "price": 57
+      },
+      {
+        "date": "2025-12-01",
+        "price": 53
+      },
+      {
+        "date": "2025-12-02",
+        "price": 53
+      },
+      {
+        "date": "2025-12-03",
+        "price": 51.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 56
+      },
+      {
+        "date": "2025-12-05",
+        "price": 57
+      },
+      {
+        "date": "2025-12-06",
+        "price": 50.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 52
+      },
+      {
+        "date": "2025-12-08",
+        "price": 54.5
+      },
+      {
+        "date": "2025-12-09",
+        "price": 51.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 56
+      },
+      {
+        "date": "2025-12-11",
+        "price": 55.5
+      },
+      {
+        "date": "2025-12-12",
+        "price": 55.5
+      }
+    ]
+  },
+  "catch_garam_masala_catch_instamart": {
+    "productName": "Catch Garam Masala",
+    "brand": "Catch",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 61
+      }
+    ]
+  },
+  "catch_garam_masala_catch_zepto": {
+    "productName": "Catch Garam Masala",
+    "brand": "Catch",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 54.5
+      }
+    ]
+  },
+  "catch_garam_masala_catch_bigbasket": {
+    "productName": "Catch Garam Masala",
+    "brand": "Catch",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 54
+      }
+    ]
+  },
+  "mdh_chana_masala_mdh_blinkit": {
+    "productName": "MDH Chana Masala",
+    "brand": "MDH",
+    "platform": "blinkit",
+    "prices": [
+      {
+        "date": "2025-11-28",
+        "price": 85.5
+      },
+      {
+        "date": "2025-11-29",
+        "price": 71
+      },
+      {
+        "date": "2025-11-30",
+        "price": 78.5
+      },
+      {
+        "date": "2025-12-01",
+        "price": 74
+      },
+      {
+        "date": "2025-12-02",
+        "price": 76
+      },
+      {
+        "date": "2025-12-03",
+        "price": 80.5
+      },
+      {
+        "date": "2025-12-04",
+        "price": 70.5
+      },
+      {
+        "date": "2025-12-05",
+        "price": 81.5
+      },
+      {
+        "date": "2025-12-06",
+        "price": 78.5
+      },
+      {
+        "date": "2025-12-07",
+        "price": 84
+      },
+      {
+        "date": "2025-12-08",
+        "price": 84
+      },
+      {
+        "date": "2025-12-09",
+        "price": 80.5
+      },
+      {
+        "date": "2025-12-10",
+        "price": 73
+      },
+      {
+        "date": "2025-12-11",
+        "price": 77
+      },
+      {
+        "date": "2025-12-12",
+        "price": 78
+      }
+    ]
+  },
+  "mdh_chana_masala_mdh_instamart": {
+    "productName": "MDH Chana Masala",
+    "brand": "MDH",
+    "platform": "instamart",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 78
+      }
+    ]
+  },
+  "mdh_chana_masala_mdh_zepto": {
+    "productName": "MDH Chana Masala",
+    "brand": "MDH",
+    "platform": "zepto",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 77
+      }
+    ]
+  },
+  "mdh_chana_masala_mdh_bigbasket": {
+    "productName": "MDH Chana Masala",
+    "brand": "MDH",
+    "platform": "bigbasket",
+    "prices": [
+      {
+        "date": "2025-12-12",
+        "price": 75
+      }
+    ]
+  }
+}
